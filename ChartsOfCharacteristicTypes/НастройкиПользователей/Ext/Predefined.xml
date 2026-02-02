@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="PlanOfCharacteristicKindPredefinedItems" version="2.20">
+	<Item id="29a26020-cb7b-46bf-addf-7d61f1411792">
+		<Name>ВстроенныйПочтовыйКлиент</Name>
+		<Code>000000040</Code>
+		<Description>Встроенный почтовый клиент</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="5bb0ddd9-e189-400c-aa45-246060b288b5">
+				<Name>АвтооткрытиеЭлектроннойПочтыПриЗапускеПрограммы</Name>
+				<Code>000000036</Code>
+				<Description>Автооткрытие электронной почты при запуске программы</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="522a6b30-e53e-400c-821e-a2dfd8f9b84b">
+				<Name>ИзменятьСписокЭлектронныхПисемПриВыбореПапкиПисем</Name>
+				<Code>000000030</Code>
+				<Description>Изменять список электронных писем при выборе папки, а не при активизации</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="44923961-1a10-4be0-add0-0367d16e63fd">
+				<Name>КоманднаяСтрокаДляЗапускаВнешнегоХТМЛРедактора</Name>
+				<Code>000000043</Code>
+				<Description>Командная строка для запуска внешнего редактора HTML-текстов</Description>
+				<Type>
+					<v8:Type>xs:string</v8:Type>
+					<v8:StringQualifiers>
+						<v8:Length>300</v8:Length>
+						<v8:AllowedLength>Variable</v8:AllowedLength>
+					</v8:StringQualifiers>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="a045f05c-7482-46a5-a97f-cc545769ca20">
+				<Name>ПолучениеЭлектронныхПисемПриОткрытии</Name>
+				<Code>000000031</Code>
+				<Description>Получение электронных писем при открытии формы обработки почты</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="f4e050be-69a2-4891-ace8-435fcad3e253">
+				<Name>ОсновнаяУчетнаяЗапись</Name>
+				<Code>000000029</Code>
+				<Description>Учетная запись электронной почты по умолчанию</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.УчетныеЗаписиЭлектроннойПочты</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="f50e3334-7d6d-4f50-a531-c87324bf2f65">
+		<Name>ДругиеНастройки</Name>
+		<Code>000000045</Code>
+		<Description>Другие настройки</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="eac3f1d3-2fdb-48d6-819b-5b1464911177">
+				<Name>ПриОткрытииДокументовПозиционироватьсяНаДату</Name>
+				<Code>000000046</Code>
+				<Description>При открытии документов позиционироваться на дату</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="4b2bf187-42c9-4d6d-8f86-d63fc30575fb">
+		<Name>ОсновныеЗначенияДляПодстановки</Name>
+		<Code>000000042</Code>
+		<Description>Основные значения для подстановки в документы и справочники</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="a48282b8-2800-4444-9b8a-0f28c1abb09e">
+				<Name>ЗапрашиватьВидОперацииПриВводеНового</Name>
+				<Code>000000054</Code>
+				<Description>Запрашивать вид операции при вводе нового</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="4f932d6a-d3d0-4ce8-bb27-1bdec01b9c4f">
+				<Name>ОсновнаяГруппаДоступаФизическогоЛица</Name>
+				<Code>000000056</Code>
+				<Description>Основная группа доступа физического лица</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.ГруппыДоступаФизическихЛиц</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="ff877f6a-f391-4727-acd3-49a289dd2b81">
+				<Name>ОсновнаяОрганизация</Name>
+				<Code>000000022</Code>
+				<Description>Основная организация</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.Организации</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="fc4c0ded-2d6c-42ef-8a07-6f2e2f948ac3">
+				<Name>ОсновноеПодразделение</Name>
+				<Code>000000004</Code>
+				<Description>Основное подразделение</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.Подразделения</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="ae73a7f8-eb44-4e1b-841c-ecdd9cc4df51">
+				<Name>ОсновноеПодразделениеОрганизации</Name>
+				<Code>000000044</Code>
+				<Description>Основное подразделение организации</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="e93229d3-b7e1-4068-aeff-669dcd47097d">
+				<Name>ОсновнойОтветственный</Name>
+				<Code>000000005</Code>
+				<Description>Основной ответственный</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.Пользователи</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="a0b64d22-7039-4e8a-92e3-675be2e282ac">
+		<Name>ПанельФункций</Name>
+		<Code>000000052</Code>
+		<Description>Рабочий стол</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="0a6ebb89-00d1-4f97-bf67-f2ac4c496b0f">
+				<Name>ОткрыватьПриЗапускеПанельФункций</Name>
+				<Code>000000051</Code>
+				<Description>Показывать Рабочий стол</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="083dcfdb-dd17-4305-bf9c-95f1117a58e9">
+				<Name>ТекущаяСтраницаПанелиФункций</Name>
+				<Code>000000053</Code>
+				<Description>Текущая страница Рабочего стола</Description>
+				<Type>
+					<v8:Type>xs:string</v8:Type>
+					<v8:StringQualifiers>
+						<v8:Length>300</v8:Length>
+						<v8:AllowedLength>Variable</v8:AllowedLength>
+					</v8:StringQualifiers>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="4c89c9f9-5159-4bb0-84ca-2fe0cca83fd9">
+				<Name>ИспользоватьУправленческийРежимРабочегоСтола</Name>
+				<Code>000000059</Code>
+				<Description>Использовать Рабочий стол в режиме управленческого учета</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="21300a32-33ef-449f-81c0-6a81c7240eb0">
+		<Name>АвтоматическиЗагружатьКурсыВалютПриНачалеРаботыСистемы</Name>
+		<Code>000000057</Code>
+		<Description>Автоматически загружать курсы валют при начале работы системы</Description>
+		<Type>
+			<v8:Type>xs:boolean</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="463dc1fd-3eba-473f-8bf3-0306e4449708">
+		<Name>ГрафикРаботы</Name>
+		<Code>000000019</Code>
+		<Description>График работы</Description>
+		<Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ГрафикиРаботы</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="129a9cd7-229d-40b9-aa94-0a32d573608d">
+		<Name>ЗапрашиватьПодтверждениеПриЗакрытии</Name>
+		<Code>000000047</Code>
+		<Description>Запрашивать подтверждение при закрытии</Description>
+		<Type>
+			<v8:Type>xs:boolean</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="5ddb2071-3089-4778-b609-09c862bc33e8">
+		<Name>ИспользоватьНапоминания</Name>
+		<Code>000000049</Code>
+		<Description>Использовать напоминания</Description>
+		<Type>
+			<v8:Type>xs:boolean</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="8ab1afd7-25a8-4e4a-9a99-fb95ed18dba4">
+		<Name>ИспользоватьПомощникаПриемаНаРаботу</Name>
+		<Code>000000058</Code>
+		<Description>Использовать помощника приема на работу</Description>
+		<Type>
+			<v8:Type>xs:boolean</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="811d92ac-bc75-403a-80c6-a975c599820d">
+		<Name>ОсновнаяДатаНачалаОтчетов</Name>
+		<Code>000000014</Code>
+		<Description>Основная дата начала отчетов</Description>
+		<Type>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>Date</v8:DateFractions>
+			</v8:DateQualifiers>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="9dce035e-c2fd-47f9-befe-ad0d5eaa5713">
+		<Name>ОсновнойКаталогФайлов</Name>
+		<Code>000000018</Code>
+		<Description>Основной каталог файлов пользователя</Description>
+		<Type>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>300</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="0e934dd4-8d40-4e4e-8327-832a572dd5ee">
+		<Name>ПечатьДокументовБезПредварительногоПросмотра</Name>
+		<Code>000000032</Code>
+		<Description>Печать документов без предварительного просмотра</Description>
+		<Type>
+			<v8:Type>xs:boolean</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="f3aa24f4-de1c-4fda-a959-0c3bb6c4496e">
+		<Name>ПоказыватьДвиженияПриПроведении</Name>
+		<Code>000000055</Code>
+		<Description>Показывать движения при проведении</Description>
+		<Type>
+			<v8:Type>xs:boolean</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="44547529-dbbc-4db1-9f04-c33787ef2f1b">
+		<Name>ОткрыватьПриЗапускеСписокТекущихЗадачПользователя</Name>
+		<Code>000000048</Code>
+		<Description>При запуске открывать список моих задач</Description>
+		<Type>
+			<v8:Type>xs:boolean</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="9c9c34d1-2825-4025-a343-93e3749fd363">
+		<Name>УчетПоВсемОрганизациям</Name>
+		<Code>000000050</Code>
+		<Description>Учет по всем организациям</Description>
+		<Type>
+			<v8:Type>xs:boolean</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

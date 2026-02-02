@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Организация" id="46">
+			<DataPath>Объект.Организация</DataPath>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="47"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="48"/>
+		</InputField>
+		<InputField name="Путь" id="1">
+			<DataPath>Объект.Путь</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ChoiceButton>true</ChoiceButton>
+			<ContextMenu name="ПутьКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПутьРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="StartChoice">ПутьНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="Группа1" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кнопки</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="38"/>
+			<ChildItems>
+				<Button name="КнопкаВыполнитьПроцедуруОбработки" id="4">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ВыполнитьПроцедуруОбработки</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подготовить данные</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="КнопкаВыполнитьПроцедуруОбработкиРасширеннаяПодсказка" id="5"/>
+				</Button>
+				<Button name="ВыполнитьЗагрузку" id="44">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ВыполнитьЗагрузку</CommandName>
+					<ExtendedTooltip name="ВыполнитьЗагрузкуРасширеннаяПодсказка" id="45"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ДанныеФайла" id="6">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.ДанныеФайла</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ДанныеФайлаКонтекстноеМеню" id="7"/>
+			<AutoCommandBar name="ДанныеФайлаКоманднаяПанель" id="8"/>
+			<ExtendedTooltip name="ДанныеФайлаРасширеннаяПодсказка" id="9"/>
+			<SearchStringAddition name="ДанныеФайлаСтрокаПоиска" id="10">
+				<AdditionSource>
+					<Item>ДанныеФайла</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДанныеФайлаСтрокаПоискаКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="ДанныеФайлаСтрокаПоискаРасширеннаяПодсказка" id="12"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ДанныеФайлаСостояниеПросмотра" id="13">
+				<AdditionSource>
+					<Item>ДанныеФайла</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДанныеФайлаСостояниеПросмотраКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="ДанныеФайлаСостояниеПросмотраРасширеннаяПодсказка" id="15"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ДанныеФайлаУправлениеПоиском" id="16">
+				<AdditionSource>
+					<Item>ДанныеФайла</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ДанныеФайлаУправлениеПоискомКонтекстноеМеню" id="17"/>
+				<ExtendedTooltip name="ДанныеФайлаУправлениеПоискомРасширеннаяПодсказка" id="18"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ДанныеФайлаНомерСтроки" id="19">
+					<DataPath>Объект.ДанныеФайла.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДанныеФайлаНомерСтрокиКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ДанныеФайлаНомерСтрокиРасширеннаяПодсказка" id="21"/>
+				</LabelField>
+				<CheckBoxField name="ДанныеФайлаДокументОтпускаПроведен" id="49">
+					<DataPath>Объект.ДанныеФайла.ДокументОтпуска.Posted</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ДанныеФайлаДокументОтпускаПроведенКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ДанныеФайлаДокументОтпускаПроведенРасширеннаяПодсказка" id="51"/>
+				</CheckBoxField>
+				<InputField name="ДанныеФайлаТабельныйНомер" id="22">
+					<DataPath>Объект.ДанныеФайла.ТабельныйНомер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДанныеФайлаТабельныйНомерКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ДанныеФайлаТабельныйНомерРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<InputField name="ДанныеФайлаФИО" id="41">
+					<DataPath>Объект.ДанныеФайла.ФИО</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДанныеФайлаФИОКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ДанныеФайлаФИОРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ДанныеФайлаДатаНачала" id="25">
+					<DataPath>Объект.ДанныеФайла.ДатаНачала</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДанныеФайлаДатаНачалаКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ДанныеФайлаДатаНачалаРасширеннаяПодсказка" id="27"/>
+				</InputField>
+				<InputField name="ДанныеФайлаДатаОкончания" id="28">
+					<DataPath>Объект.ДанныеФайла.ДатаОкончания</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДанныеФайлаДатаОкончанияКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ДанныеФайлаДатаОкончанияРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<InputField name="ДанныеФайлаСотрудник" id="31">
+					<DataPath>Объект.ДанныеФайла.Сотрудник</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДанныеФайлаСотрудникКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ДанныеФайлаСотрудникРасширеннаяПодсказка" id="33"/>
+				</InputField>
+				<InputField name="ДанныеФайлаДокументОтпуска" id="34">
+					<DataPath>Объект.ДанныеФайла.ДокументОтпуска</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДанныеФайлаДокументОтпускаКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ДанныеФайлаДокументОтпускаРасширеннаяПодсказка" id="36"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ЗагрузкаДанныхИзExcellПоОтпускам</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВыполнитьПроцедуруОбработки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить процедуру обработки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить процедуру обработки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитьПроцедуруОбработки</Action>
+		</Command>
+		<Command name="ВыполнитьЗагрузку" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить загрузку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить загрузку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитьЗагрузку</Action>
+		</Command>
+	</Commands>
+</Form>

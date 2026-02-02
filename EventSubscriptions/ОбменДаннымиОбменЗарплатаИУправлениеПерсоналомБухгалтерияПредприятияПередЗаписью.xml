@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<EventSubscription uuid="ee41e692-7112-4dd4-90a7-c3f49e170004">
+		<Properties>
+			<Name>ОбменДаннымиОбменЗарплатаИУправлениеПерсоналомБухгалтерияПредприятияПередЗаписью</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обмен данными обмен зарплата и управление персоналом бухгалтерия предприятия перед записью</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Source>
+				<v8:Type>cfg:CatalogObject.НоменклатурныеГруппы</v8:Type>
+				<v8:Type>cfg:CatalogObject.ВычетыИПН</v8:Type>
+				<v8:Type>cfg:CatalogObject.Резервы</v8:Type>
+				<v8:Type>cfg:CatalogObject.Банки</v8:Type>
+				<v8:Type>cfg:CatalogObject.ВидыДеятельности</v8:Type>
+				<v8:Type>cfg:CatalogObject.Контрагенты</v8:Type>
+				<v8:Type>cfg:CatalogObject.ПодразделенияОрганизаций</v8:Type>
+				<v8:Type>cfg:CatalogObject.БанковскиеСчета</v8:Type>
+				<v8:Type>cfg:CatalogObject.КлассификаторСтранМира</v8:Type>
+				<v8:Type>cfg:CatalogObject.СотрудникиОрганизаций</v8:Type>
+				<v8:Type>cfg:CatalogObject.Субконто</v8:Type>
+				<v8:Type>cfg:CatalogObject.Валюты</v8:Type>
+				<v8:Type>cfg:CatalogObject.КартСчета</v8:Type>
+				<v8:Type>cfg:CatalogObject.ВидыКонтактнойИнформации</v8:Type>
+				<v8:Type>cfg:CatalogObject.ДоговорыКонтрагентов</v8:Type>
+				<v8:Type>cfg:CatalogObject.СтатьиЗатрат</v8:Type>
+				<v8:Type>cfg:CatalogObject.Организации</v8:Type>
+				<v8:Type>cfg:CatalogObject.Кассы</v8:Type>
+				<v8:Type>cfg:CatalogObject.ДокументыУдостоверяющиеЛичность</v8:Type>
+				<v8:Type>cfg:CatalogObject.ФизическиеЛица</v8:Type>
+				<v8:Type>cfg:CatalogObject.Пользователи</v8:Type>
+				<v8:Type>cfg:CatalogObject.НалогиСборыОтчисления</v8:Type>
+				<v8:Type>cfg:CatalogObject.ДолжностиОрганизаций</v8:Type>
+				<v8:Type>cfg:CatalogObject.ОбъектыСтроительства</v8:Type>
+				<v8:Type>cfg:CatalogObject.ОснованияУвольнения</v8:Type>
+			</Source>
+			<Event>BeforeWrite</Event>
+			<Handler>CommonModule.ОбменДаннымиСобытияЗУП.ОбменДаннымиОбменЗарплатаИУправлениеПерсоналомБухгалтерияПредприятияПередЗаписью</Handler>
+		</Properties>
+	</EventSubscription>
+</MetaDataObject>

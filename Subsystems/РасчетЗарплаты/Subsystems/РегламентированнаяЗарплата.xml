@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Subsystem uuid="3fc63d2d-747a-4293-9348-fe095d5df0a0">
+		<Properties>
+			<Name>РегламентированнаяЗарплата</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регламентированная зарплата</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<IncludeHelpInContents>true</IncludeHelpInContents>
+			<IncludeInCommandInterface>false</IncludeInCommandInterface>
+			<UseOneCommand>false</UseOneCommand>
+			<Explanation/>
+			<Picture/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.Налоги</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonTemplate.РасчетСреднегоЗаработка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ПроцедурыНалоговогоУчета</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.РегламентированнаяОтчетность</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.ФормаВыбораРаботникаОрганизации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.БанковскиеСчета</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыКомпенсацийЗаВредныеУсловияТруда</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыСтажа</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ГрафикиРаботыФизЛиц</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.КлассификаторИспользованияРабочегоВремени</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.КоэффициентыСтажа</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Организации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПодразделенияОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Смены</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ТарифныеРазряды</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ТехнологическиеОперации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВводКоэффициентовИндексацииЗаработка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВводСведенийОПлановыхНачисленияхРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВводСведенийОПлановыхУдержанияхРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ДепонированиеЗаработнойПлаты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ДоговорНаВыполнениеРаботСФизЛицом</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗарплатаКВыплатеОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИЛПеречислениеПолучателям</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИсполнительныйЛист</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеЗарплатыРаботникамОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеОтпускаРаботникамОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеПоБольничномуЛисту</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НевыходыВОрганизациях</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОплатаПоСреднемуЗаработку</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОплатаПраздничныхИВыходныхДнейОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОплатаСверхурочныхЧасов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтпускПоУходуЗаРебенком</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПланГрафикУчетаРабочегоВремени</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеВходящее</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеИсходящее</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПремииРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПриходныйКассовыйОрдер</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасходныйКассовыйОрдер</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасчетНалоговПриПоступленииАктивовУслуг</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасчетПениОПВиСО</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасчетПриУвольненииРаботникаОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасчетУдержанийРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияПростоевВОрганизациях</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияПрочихДоходовВЦеляхНалогообложения</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияРазовыхНачисленийРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияРазовыхУдержанийРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.СдельныйНаряд</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Сторнирование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ТабельУчетаРабочегоВремениОрганизации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.УдержаниеИПНиОПВНУ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DocumentJournal.ДокументыПоНачислениюЗарплаты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DocumentJournal.ПлановыеДанныеДляРасчетов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DocumentJournal.РасчетОплатыНеявок</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DocumentJournal.РегламентныеДокументы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыВремени</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыДействияСНачислением</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыДоговоровСФизЛицами</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыОграниченияПособия</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыОперацийПКО</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыОперацийПоступлениеБезналичныхДенежныхСредств</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыОперацийППИсходящее</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыОперацийРКО</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыПремии</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыПростояРаботника</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыРабочихГрафиков</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыТарифныхСтавок</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВидыУчетаВремени</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВыплаченностьЗарплаты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ИспользованиеГрафиковРаботыПриОплатеСреднегоЗаработка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ПорядокПогашенияЗайма</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ПорядокУчетаРабочегоВремениПриРасчетеСреднегоЗаработка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ПричиныНетрудоспособности</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.СпособыВыплатыЗарплаты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.СпособыПеречисленияПоИсполнительномуЛисту</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.СпособыРасчетаОплатыТруда</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.СпособыРасчетаСуммКВыплате</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ХарактерВыплатыЗарплаты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ХарактерВыплатыПоДоговору</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.УдалитьАнализНачисленийРаботникамОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.УдалитьАнализУдержанийРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчетПоРасчетуПениОПВиСО</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.УдалитьРасчетныеВедомостиОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.УдалитьРасчетныеЛисткиОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.УдалитьСводНачисленнойЗарплатыОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.СводУдержанийПоИсполнительнымЛистам</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.СпискиУдержанийПоИсполнительнымЛистам</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.УдалитьСтруктураЗадолженностиОрганизацийПередПолучателямиИЛ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.УдалитьСтруктураЗадолженностиОрганизацийПередРаботниками</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.УдалитьТабельУчетаРабочегоВремени</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.АнализНеявок</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ВыгрузкаДанныхМТ102</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ВыплатаЗарплатыРасходнымиОрдерами</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ПерерасчетЗарплатыОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.РасчетРегламентированнойЗарплаты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.АвансыРаботникамОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ВычетыПоДоходам</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ГрафикиРаботыПоВидамВремени</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДоговорникиОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДоначисленияСотрудникам</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ЗаполнениеПлановыхНачислений</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ЗначенияПоказателейСхемМотивации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.КартСчетаФизЛиц</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.КодыОрганизацийВБанковскойСистеме</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.КоэффициентыИндексацииЗаработка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.КоэффициентыОплатыСверхнормативныхРабот</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ОтветственныеЛицаОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПериодыНачисленийСотрудников</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПлановыеНачисленияРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПлановыеУдержанияРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РазмерТарифныхСтавок</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РасчетчикиЗарплатыОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РегламентированныеРасчетныеПоказатели</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.РегламентированныйПроизводственныйКалендарь</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.СтавкаРефинансированияНБ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УдалитьЗначенияПоказателейСхемМотивации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УчетнаяПолитикаПоПерсоналуОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ШкалаКоэффициентовСтажа</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ШкалаСтавокУдержаний</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ВзаиморасчетыОрганизацийСКонтрагентамиФизЛицами</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ВзаиморасчетыОрганизацийСПолучателямиИЛ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ВзаиморасчетыСДепонентамиОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ВзаиморасчетыСРаботникамиОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ПогашениеЗаймовРаботникамиОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.РабочееВремяРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.РасчетПервойПоловиныМесяца</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ФактическаяВыработкаРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ChartOfAccounts.ТиповойКСБУ77</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCalculationTypes.ДополнительныеНачисленияОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCalculationTypes.ОсновныеНачисленияОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCalculationTypes.СреднийЗаработок</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCalculationTypes.УдержанияОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CalculationRegister.ДополнительныеНачисленияРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CalculationRegister.ОсновныеНачисленияРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CalculationRegister.РасчетСреднегоЗаработка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CalculationRegister.УдержанияРаботниковОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">FilterCriterion.ДокументыИсправления</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АвансовыйОтчет</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.НастройкаИспользованияРабочегоВремениДляРасчетаЗПСотрудниковОрганизаций</xr:Item>
+			</Content>
+		</Properties>
+		<ChildObjects>
+			<Subsystem>ОтражениеВБухУчете</Subsystem>
+		</ChildObjects>
+	</Subsystem>
+</MetaDataObject>

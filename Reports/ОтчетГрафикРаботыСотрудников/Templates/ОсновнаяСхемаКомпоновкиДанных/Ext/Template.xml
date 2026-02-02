@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СотрудникКод</dataPath>
+			<field>СотрудникКод</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Табельный номер</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПодразделениеОрганизации</dataPath>
+			<field>ПодразделениеОрганизации</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СотрудникДатаНачала</dataPath>
+			<field>СотрудникДатаНачала</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СотрудникДатаОкончания</dataPath>
+			<field>СотрудникДатаОкончания</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СотрудникДолжностьНаименование</dataPath>
+			<field>СотрудникДолжностьНаименование</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СотрудникФизлицоНаименование</dataPath>
+			<field>СотрудникФизлицоНаименование</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОсновноеЗначение</dataPath>
+			<field>ОсновноеЗначение</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ГрафикРаботы</dataPath>
+			<field>ГрафикРаботы</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДеньНедели</dataPath>
+			<field>ДеньНедели</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаВыходаНаСмену</dataPath>
+			<field>ДатаВыходаНаСмену</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата выхода на смену</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВремяВыходаНаСмену</dataPath>
+			<field>ВремяВыходаНаСмену</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Время выхода на смену</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВремяОкончанияСмены</dataPath>
+			<field>ВремяОкончанияСмены</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Время окончания смены</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОкончанияСмены</dataPath>
+			<field>ДатаОкончанияСмены</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата окончания смены</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	РаботникиОрганизаций.ПодразделениеОрганизации,
+	РаботникиОрганизаций.Сотрудник.ДатаНачала,
+	РаботникиОрганизаций.Сотрудник.ДатаОкончания,
+	РаботникиОрганизаций.Сотрудник.Код,
+	РаботникиОрганизаций.Сотрудник.Должность.Наименование,
+	РаботникиОрганизаций.Сотрудник.Физлицо.Наименование,
+	ВложенныйЗапрос.Дата КАК ДатаВыходаНаСмену,
+	ВложенныйЗапрос.ОсновноеЗначение,
+	ВложенныйЗапрос1.ГрафикРаботы,
+	ВЫБОР
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 1
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Понедельник)
+			ТОГДА ВложенныйЗапрос1.ВремяНачала
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 2
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Вторник)
+			ТОГДА ВложенныйЗапрос1.ВремяНачала
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 3
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Среда)
+			ТОГДА ВложенныйЗапрос1.ВремяНачала
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 4
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Четверг)
+			ТОГДА ВложенныйЗапрос1.ВремяНачала
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 5
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Пятница)
+			ТОГДА ВложенныйЗапрос1.ВремяНачала
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 6
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Суббота)
+			ТОГДА ВложенныйЗапрос1.ВремяНачала
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 7
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Воскресенье)
+			ТОГДА ВложенныйЗапрос1.ВремяНачала
+	КОНЕЦ КАК ВремяВыходаНаСмену,
+	ВЫБОР
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 1
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Понедельник)
+			ТОГДА ВложенныйЗапрос1.ВремяОкончания
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 2
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Вторник)
+			ТОГДА ВложенныйЗапрос1.ВремяОкончания
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 3
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Среда)
+			ТОГДА ВложенныйЗапрос1.ВремяОкончания
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 4
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Четверг)
+			ТОГДА ВложенныйЗапрос1.ВремяОкончания
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 5
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Пятница)
+			ТОГДА ВложенныйЗапрос1.ВремяОкончания
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 6
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Суббота)
+			ТОГДА ВложенныйЗапрос1.ВремяОкончания
+		КОГДА ДЕНЬНЕДЕЛИ(ВложенныйЗапрос.Дата) = 7
+				И ВложенныйЗапрос1.ДеньНедели = ЗНАЧЕНИЕ(перечисление.ДниНедели.Воскресенье)
+			ТОГДА ВложенныйЗапрос1.ВремяОкончания
+	КОНЕЦ КАК ВремяОкончанияСмены,
+	ВложенныйЗапрос1.ДеньНедели,
+	ВложенныйЗапрос.Дата КАК ДатаОкончанияСмены
+ИЗ
+	РегистрСведений.РаботникиОрганизаций КАК РаботникиОрганизаций
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			ГрафикиРаботыПоВидамВремени.Дата КАК Дата,
+			МАКСИМУМ(ГрафикиРаботыПоВидамВремени.ОсновноеЗначение) КАК ОсновноеЗначение,
+			ГрафикиРаботыПоВидамВремени.ГрафикРаботы КАК ГрафикРаботы
+		ИЗ
+			РегистрСведений.ГрафикиРаботыПоВидамВремени КАК ГрафикиРаботыПоВидамВремени
+		ГДЕ
+			ГрафикиРаботыПоВидамВремени.Месяц &gt;= НАЧАЛОПЕРИОДА(&amp;Месяц, МЕСЯЦ)
+			И ГрафикиРаботыПоВидамВремени.Месяц &lt;= КОНЕЦПЕРИОДА(&amp;Месяц, ДЕНЬ)
+		
+		СГРУППИРОВАТЬ ПО
+			ГрафикиРаботыПоВидамВремени.ГрафикРаботы,
+			ГрафикиРаботыПоВидамВремени.Дата) КАК ВложенныйЗапрос
+		ПО РаботникиОрганизаций.ГрафикРаботы = ВложенныйЗапрос.ГрафикРаботы
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			ГрафикиРаботыПериодыСмены.Ссылка КАК ГрафикРаботы,
+			МИНИМУМ(ГрафикиРаботыПериодыСмены.ВремяНачала) КАК ВремяНачала,
+			МАКСИМУМ(ГрафикиРаботыПериодыСмены.ВремяОкончания) КАК ВремяОкончания,
+			ГрафикиРаботыПериодыСмены.ДеньНедели КАК ДеньНедели
+		ИЗ
+			Справочник.ГрафикиРаботы.ПериодыСмены КАК ГрафикиРаботыПериодыСмены
+		
+		СГРУППИРОВАТЬ ПО
+			ГрафикиРаботыПериодыСмены.Ссылка,
+			ГрафикиРаботыПериодыСмены.ДеньНедели) КАК ВложенныйЗапрос1
+		ПО РаботникиОрганизаций.ГрафикРаботы = ВложенныйЗапрос1.ГрафикРаботы</query>
+	</dataSet>
+	<parameter>
+		<name>Месяц</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Месяц</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ПодразделениеОрганизации</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>1c784de9-1801-4ca1-a083-60a3e61f0207</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Месяц</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfNextMonth</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>b50d54de-6f78-4180-aa24-e039d83f06ce</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Месяц</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">End</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemTable">
+				<dcsset:row>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ПодразделениеОрганизации</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>СотрудникКод</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>СотрудникФизлицоНаименование</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ДатаВыходаНаСмену</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ВремяВыходаНаСмену</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ДатаОкончанияСмены</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ВремяОкончанияСмены</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ГрафикРаботы</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:row>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

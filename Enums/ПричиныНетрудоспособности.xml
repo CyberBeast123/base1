@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="5da0bbdc-f8cb-4446-8885-f0cded1b776e">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ПричиныНетрудоспособности" category="Ref">
+				<xr:TypeId>aa69da1b-d531-47a2-bcd6-34201945c1da</xr:TypeId>
+				<xr:ValueId>1d2e0d41-e663-4524-8256-d5191ce8bd1a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ПричиныНетрудоспособности" category="Manager">
+				<xr:TypeId>bbc391a4-a3ea-4ea1-aab5-b4c49dc3cc42</xr:TypeId>
+				<xr:ValueId>53545c9b-dd79-4130-bbcd-c0e8abee85e8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ПричиныНетрудоспособности" category="List">
+				<xr:TypeId>d3e59a7a-d473-4ab7-b2b2-705c42981829</xr:TypeId>
+				<xr:ValueId>ad59b1a6-8429-450a-9843-3c2017fd3997</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ПричиныНетрудоспособности</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Причины нетрудоспособности</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>(Регл)</Comment>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="97f698fe-aec0-4def-b2fe-39cdbe31bf15">
+				<Properties>
+					<Name>ОбщееЗаболевание</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Общее заболевание</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Включая травмы по дороге на работу</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="483ee4dc-3d5f-437f-99da-448859a39a73">
+				<Properties>
+					<Name>ПоУходуДо3хЛет</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По уходу до 3-х лет (в стационаре)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Оплачивается по стажу весь б/л</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="77b75392-4a57-4a16-a6ac-5e90ee6c3a45">
+				<Properties>
+					<Name>ПоУходуОт3хЛетДляТяжелоБольных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По уходу за ребенком с 3-х до 14-ти лет (в стационаре при лечении тяжело больных детей)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Оплачивается по стажу весь б/л</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f1707922-4ff3-47fc-8e55-23661c7db7d3">
+				<Properties>
+					<Name>ПоУходуДо14хЛет</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По уходу за ребенком до 14-ти лет</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Оплачивается не более 10 дней</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f8f5e9c5-0be4-4057-b4ec-790788079b51">
+				<Properties>
+					<Name>ПоБеременностиИРодам</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отпуск по беременности и родам</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fda9e566-40b6-4983-9fbd-758874f79232">
+				<Properties>
+					<Name>ТравмаНаПроизводстве</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Травма на производстве</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2556e5b5-3500-4d3e-859e-8790784ea1bd">
+				<Properties>
+					<Name>ТравмаВБыту</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Травма в быту</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="97b1aa88-13d7-4c06-afa1-24a1d8110cc1">
+				<Properties>
+					<Name>ТравмаНеоплачиваемая</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Травма неоплачиваемая</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

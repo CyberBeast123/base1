@@ -1,0 +1,835 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="b8cf6f5f-3218-4b80-9cdd-5f69c27ce49e">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СпособыРасчетаОплатыТруда" category="Ref">
+				<xr:TypeId>47c7ba0c-e864-4eea-97bf-c3f3f485acb6</xr:TypeId>
+				<xr:ValueId>bdb99f26-f9db-4b93-bd74-a5c552fe1587</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СпособыРасчетаОплатыТруда" category="Manager">
+				<xr:TypeId>4f597637-d50b-4322-b09b-6203059b7542</xr:TypeId>
+				<xr:ValueId>a6c35e1e-9204-47b2-9756-bcf59c9f0ed7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СпособыРасчетаОплатыТруда" category="List">
+				<xr:TypeId>8fa1cb81-de86-47de-86e2-d76ac630de95</xr:TypeId>
+				<xr:ValueId>8dba4e70-8993-4231-b1b1-48414adaf9ed</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СпособыРасчетаОплатыТруда</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Способы расчета оплаты труда</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>(Общ)</Comment>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="c90b01c1-920a-44ca-bf41-68ce2bb8bc96">
+				<Properties>
+					<Name>ПоМесячнойТарифнойСтавкеПоЧасам</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячной тарифной ставке по часам</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d08581e8-2e02-4a8a-839a-a92fb41caa4f">
+				<Properties>
+					<Name>ПоМесячнойТарифнойСтавкеПоДням</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячной тарифной ставке по дням</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d23ee7f8-aabd-40a4-b1d9-86e38ba4942e">
+				<Properties>
+					<Name>ПоМесячнойТарифнойСтавкеПоЧасамДляПочасовогоОтклонения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячной тарифной ставке по часам для почасового отклонения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a14439a1-e0d3-40fc-a2ff-2570b5da22d0">
+				<Properties>
+					<Name>ПоМесячнойТарифнойСтавкеПоОсновнымИБольничнымДням</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячной тарифной ставке по основным и больничным дням</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="48942249-a1c5-4e17-8be3-c04e6b83c4c9">
+				<Properties>
+					<Name>ПоДневнойТарифнойСтавке</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По дневной тарифной ставке</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f1841db5-d176-4102-a637-90dc80f905d4">
+				<Properties>
+					<Name>ПоЧасовойТарифнойСтавке</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По часовой тарифной ставке</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9e68e431-937a-450c-afbd-72e32245a6b7">
+				<Properties>
+					<Name>ПоЧасовойТарифнойСтавкеДляПочасовогоОтклонения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По часовой тарифной ставке для почасового отклонения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5425c400-843c-4120-a0f8-65fa9ec970bd">
+				<Properties>
+					<Name>Процентом</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Процентом</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="44593c89-52a6-4064-99ca-3e959d1a0461">
+				<Properties>
+					<Name>ФиксированнойСуммой</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Фиксированной суммой</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b1ab3330-b095-47ae-b119-e17d92324ec9">
+				<Properties>
+					<Name>ФиксированнойСуммойДляПочасовогоОтклонения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Фиксированной суммой для почасового отклонения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="42fc81d1-b3aa-4461-958c-bfef37c9e8b5">
+				<Properties>
+					<Name>ПоДоговоруФиксированнойСуммой</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По договору фиксированной суммой</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b8f99418-6c47-436f-bf15-36494528e137">
+				<Properties>
+					<Name>ПоСреднемуЗаработку</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По среднему заработку</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e67f18c6-7e6e-4c81-bf7c-377cf54f14f1">
+				<Properties>
+					<Name>ПоСреднемуЗаработкуДляПочасовогоОтклонения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По среднему заработку для почасового отклонения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cf45c227-438f-4412-85df-7d8e660d0f74">
+				<Properties>
+					<Name>ПоСреднемуЗаработкуДляБольничных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По среднему заработку для больничных</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Регл)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fb141a91-aac5-456f-937a-31b1e88f26fe">
+				<Properties>
+					<Name>ПоСреднемуЗаработкуДляОтпуска</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По среднему заработку для отпуска</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Регл)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bc93dab6-714a-4c95-9cd4-020a01b6e0ab">
+				<Properties>
+					<Name>СдельныйЗаработок</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сдельный заработок</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="65d202af-32fe-438b-add9-99b88a526a35">
+				<Properties>
+					<Name>НулеваяСумма</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Нулевая сумма</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ) ВР без расчета результата</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c2cd885e-4861-4883-9ebf-7783ee2f13d5">
+				<Properties>
+					<Name>НулеваяСуммаДляПочасовогоОтклонения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Нулевая сумма для почасового отклонения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ) ВР без расчета результата</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f6185e54-92f5-4913-8c9e-9db871e7b49b">
+				<Properties>
+					<Name>ДоплатаДоСреднегоЗаработка</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доплата до среднего заработка</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Регл)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e403ca82-7028-4da3-b682-1ff12a202016">
+				<Properties>
+					<Name>ИсполнительныйЛистФиксСуммойДоПредела</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнительный лист фиксированной суммой до предела</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Регл)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0ceb00d3-9889-4761-ad72-2a3cc440b508">
+				<Properties>
+					<Name>ИсполнительныйЛистПроцентом</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнительный лист процентом</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Регл)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bb4416cd-b77c-4f49-978b-3092b9bd0544">
+				<Properties>
+					<Name>ИсполнительныйЛистПроцентомДоПредела</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнительный лист процентом до предела</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Регл)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6dc049d7-27e9-4290-a602-4e9e4d1ed246">
+				<Properties>
+					<Name>УдержаниеФиксированнойСуммой</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удержание фиксированной суммой</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2fdc2425-6d21-4924-b953-97ece1a565ba">
+				<Properties>
+					<Name>ДоплатаЗаНочныеЧасы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доплата за ночные часы</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>(Общ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fef7f8a9-5b58-4084-b28e-58134e16f1f0">
+				<Properties>
+					<Name>ПочтовыйСбор</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Почтовый сбор</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="08c3991f-80b0-4efe-acf2-3cb37ecfbb15">
+				<Properties>
+					<Name>ПоМесячномуРасчетномуПоказателю</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячному расчетному показателю</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="acfba2ee-aed7-4808-8d64-635ca99a55d7">
+				<Properties>
+					<Name>ПоМесячномуРасчетномуПоказателюПоЧасам</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячному расчетному показателю по часам</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f3051962-15ab-4e02-8c4f-f3ada125db10">
+				<Properties>
+					<Name>ПоМесячномуРасчетномуПоказателюПоДням</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячному расчетному показателю по дням</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b01f74d3-d0f5-4a95-83d3-fd80e1866e98">
+				<Properties>
+					<Name>ПоМинимальнойЗаработнойПлате</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По минимальной заработной плате</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c4b7647f-85a4-4ab8-9409-0cfdc70398df">
+				<Properties>
+					<Name>ПоМинимальнойЗаработнойПлатеПоДням</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По минимальной заработной плате по дням</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8dd90f10-63ab-4c36-a4fd-0b2f71fa7efa">
+				<Properties>
+					<Name>ПоМинимальнойЗаработнойПлатеПоЧасам</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По минимальной заработной плате по часам</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2af6f45b-eaac-492a-9303-f8df2f18db65">
+				<Properties>
+					<Name>ПроцентомПоЧасовойТарифнойСтавке</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Процентом по часовой тарифной ставке</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9cb6d8c9-1f34-4e7e-832d-3cebe2f93eaf">
+				<Properties>
+					<Name>ОтСтажаПоЧасовойТарифнойСтавке</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>От стажа по часовой тарифной ставке</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="4c739a60-a11c-4e04-9290-f1ae73a0d229">
+				<Properties>
+					<Name>ОтСтажаПоДневнойТарифнойСтавке</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>От стажа по дневной тарифной ставке</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e412272d-8877-4ac5-8999-f2348bf3b26f">
+				<Properties>
+					<Name>ОтСтажаПоМесячнойТарифнойСтавкеПоДням</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>От стажа по месячной тарифной ставке по дням</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b38b4441-d063-4336-84fc-6cf201f88521">
+				<Properties>
+					<Name>ОтСтажаПоМесячнойТарифнойСтавкеПоЧасам</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>От стажа по месячной тарифной ставке по часам</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="24b4eb77-0d8b-419d-9bc0-3dce79bc3abc">
+				<Properties>
+					<Name>ОтСтажаПроцентом</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>От стажа процентом</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="183f8c7f-6ff8-4ab5-b7d6-f467eedda954">
+				<Properties>
+					<Name>ПроизвольнаяФормула</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Произвольная формула</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="074ae6e5-2077-454e-afc8-fe7e9382903c">
+				<Properties>
+					<Name>УдалитьПоМесячнойТарифнойСтавкеОтОбратного</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячной тарифной ставке от обратного (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6eac42e8-e322-4af0-bf72-f08f2e2a9b66">
+				<Properties>
+					<Name>УдалитьПоМесячнойТарифнойСтавкеОтОбратногоПоДням</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячной тарифной ставке от обратного по дням (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="27eec2f4-1927-4474-9a28-78e63a6936cb">
+				<Properties>
+					<Name>УдалитьПоМесячнойТарифнойСтавкеОтОбратногоПоЧасам</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По месячной тарифной ставке от обратного по часам (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="67a8532c-38df-4981-a324-af12ddf11094">
+				<Properties>
+					<Name>УдалитьПоЧасовойТарифнойСтавкеОтОбратного</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По часовой тарифной ставке от обратного (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bc598e00-e40b-4471-afed-0d89e8b4493a">
+				<Properties>
+					<Name>УдалитьПоДоговоруОтОбратного</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По договору от обратного (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d469cb5b-770c-4769-b5f5-96c3bc9e0d90">
+				<Properties>
+					<Name>УдалитьП1</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>П1 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="40b1395c-898c-4467-8281-b405aad709ab">
+				<Properties>
+					<Name>УдалитьП1УП2УП3ДП4</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>(П1 * П2 * П3) / П4 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0bfb36d8-c89e-4e3a-be9c-d2efa5ef823b">
+				<Properties>
+					<Name>УдалитьП1УП2</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>П1 * П2 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1aaa3967-be07-41de-aa1b-495eab469a89">
+				<Properties>
+					<Name>УдалитьП1УП2УП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>П1 * П2 * П3 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f4e5e695-a400-4469-9a92-441384e51f6d">
+				<Properties>
+					<Name>УдалитьП1УП2ДП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>(П1 * П2) / П3 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="88e30702-a958-4ab0-a3e4-cc57ac86356d">
+				<Properties>
+					<Name>УдалитьП1ДП2УП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>П1 / (П2 * П3) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="80413648-7308-4d94-9067-72b66bc84423">
+				<Properties>
+					<Name>УдалитьП1ОП2</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>П1 Оценить по шкале П2 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a73d0e80-58a2-4a82-a073-87659d4a04fd">
+				<Properties>
+					<Name>УдалитьП1ОП2УП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>(П1 Оценить по шкале П2) * П3 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="62ea34f2-510c-4ec7-bea9-5d916d7b026d">
+				<Properties>
+					<Name>УдалитьП1ОП2ДП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>(П1 Оценить по шкале П2) / П3 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ee8fc0a0-b6f6-4975-828c-1874e6f88b4d">
+				<Properties>
+					<Name>УдалитьП3ДП1ОП2</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>П3 / (П1 Оценить по шкале П2) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="df8ca03f-9e46-4786-a78b-9fa03c0e0040">
+				<Properties>
+					<Name>УдалитьП1УП2ОП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>(П1 * П2) Оценить по шкале П3 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="feef712e-5c79-48e7-a298-e69c66acc5f2">
+				<Properties>
+					<Name>УдалитьП1ДП2ОП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>(П1 / П2) Оценить по шкале П3 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="010c29f7-7133-47cf-8b86-236512f735a0">
+				<Properties>
+					<Name>УдалитьМаксП1_П2УП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Макс(П1, П2 * П3) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="60193ee6-488b-49e1-888b-8e5e166cdc90">
+				<Properties>
+					<Name>УдалитьМинП1_П2УП3</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Мин(П1, П2 * П3) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="83bd1766-ac49-4877-8097-14919223a9e3">
+				<Properties>
+					<Name>УдалитьМаксП1_П2УП3ОП4</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Макс(П1, П2 * (П3 оценить П4)) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="eaed684b-0d20-4a94-8ea3-8ce2e2f6a121">
+				<Properties>
+					<Name>УдалитьМинП1_П2УП3ОП4</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Мин(П1, П2 * (П3 оценить П4)) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1c51ff2b-e37b-4b43-a022-9b6af965a7d6">
+				<Properties>
+					<Name>УдалитьМаксП1УП2_П5ДП3УП4</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Макс(П1 * П2, П5 / П3 * П4) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a20bb06b-d72b-4efb-bec5-349ab1d85764">
+				<Properties>
+					<Name>УдалитьМаксП1УП2ДП3ВП4_0</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Макс(П1 * П2 / П3 - П4, 0) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ed95502a-2769-499c-a63c-072455521a8b">
+				<Properties>
+					<Name>УдалитьМаксП1ВП2_0</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Макс(П1 - П2, 0) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="716d3639-ea84-41c5-897f-a5c950cbe2e8">
+				<Properties>
+					<Name>УдалитьМаксП1УП2_П3УП4ДП5</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Макс(П1 * П2, П3 *  П4 / П5) (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="09d9570d-53c7-42ae-82eb-4d87d929d2df">
+				<Properties>
+					<Name>УдалитьМаксП1_П2УП3УП4ДП5</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Макс(П1, П2 * П3) * П4 / П5 (удалить)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b89dbf65-f69a-4b83-a6ce-195a0cf565d7">
+				<Properties>
+					<Name>ДоплатаЗаДополнительнуюДневнуюСмену</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доплата за дополнительную дневную смену</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="efb583b1-bba9-498f-9f4f-3b6f56765bb0">
+				<Properties>
+					<Name>ДоплатаЗаДополнительнуюНочнуюСмену</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доплата за дополнительную ночную смену</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

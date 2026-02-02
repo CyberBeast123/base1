@@ -1,0 +1,1253 @@
+﻿<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="urn:com.workday/bsvc">
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Adjust_Time_Off_Request" type="d2p1:Adjust_Time_Off_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Enter_Time_Off_Request" type="d2p1:Enter_Time_Off_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Get_Absence_Inputs_Request" type="d2p1:Get_Absence_Inputs_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Get_Absence_Inputs_Response" type="d2p1:Get_Absence_Inputs_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Get_Carryover_Override_Request" type="d2p1:Get_Carryover_Override_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Get_Carryover_Override_Response" type="d2p1:Get_Carryover_Override_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Get_Override_Balances_Request" type="d2p1:Get_Override_Balances_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Get_Override_Balances_Response" type="d2p1:Get_Override_Balances_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Get_Time_Off_Plan_Balances_Request" type="d2p1:Get_Time_Off_Plan_Balances_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Get_Time_Off_Plan_Balances_Response" type="d2p1:Get_Time_Off_Plan_Balances_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Import_Time_Off_Request_Event_Batch_Request" type="d2p1:Import_Time_Off_Request_Event_Batch_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Processing_Fault" type="d2p1:Processing_FaultType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Put_Absence_Input_Request" type="d2p1:Put_Absence_Input_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Put_Absence_Input_Response" type="d2p1:Put_Absence_Input_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Put_Carryover_Override_Request" type="d2p1:Put_Carryover_Override_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Put_Carryover_Override_Response" type="d2p1:Put_Carryover_Override_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Put_Import_Process_Response" type="d2p1:Put_Import_Process_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Put_Override_Balance_Request" type="d2p1:Put_Override_Balance_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Put_Override_Balance_Response" type="d2p1:Put_Override_Balance_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Request_Leave_of_Absence_Request" type="d2p1:Request_Leave_of_Absence_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Request_Leave_of_Absence_Response" type="d2p1:Request_Leave_of_Absence_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Request_Return_from_Leave_of_Absence_Request" type="d2p1:Request_Return_from_Leave_of_Absence_RequestType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Request_Return_from_Leave_of_Absence_Response" type="d2p1:Request_Return_from_Leave_of_Absence_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Time_Off_Event_Response" type="d2p1:Time_Off_Event_ResponseType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Validation_Fault" type="d2p1:Validation_FaultType"/>
+	<property xmlns:d2p1="urn:com.workday/bsvc" name="Workday_Common_Header" type="d2p1:Workday_Common_HeaderType"/>
+	<property name="version" type="xs:string" form="Attribute"/>
+	<valueType name="Absence_ComponentReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Absence_InputReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Absence_Plan__All_ReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Absence_TableReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Allowance_Unit_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Allowance_Value_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Application_BatchReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Assignable_RoleReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Benefit_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Bonus_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="COBRA_Eligibility_ReasonReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="COBRA_ParticipantReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Calculated_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Carryover_Expiration_Limit_OverrideReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Commission_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="CompanyReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Compensation_GradeReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Compensation_Grade_ProfileReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Compensation_PackageReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Compensation_PeriodReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Compensation_StepReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Costing_Allocation_LevelReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="CurrencyReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="DependentReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Earning__All_ReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Event_Attachment_CategoryReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Event_Classification_SubcategoryReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="FrequencyReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Leave_Request_EventReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Leave_Type_ReasonReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Leave_of_Absence_TypeReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Merit_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="OrganizationReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Period_Salary_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="PositionReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Position_ElementReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Role_AssignerReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="RoleeReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Salary_Pay_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Salary_Unit_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Stock_PlanReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Tenanted_Payroll_WorktagReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Time_OffReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Time_Off_EntryReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Time_Off_Plan_BalanceReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Time_Off_ReasonReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Time_Off_TypeReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Unique_IdentifierReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Unit_of_TimeReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="Web_Service_Background_Process_RuntimeReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<valueType name="WorkerReferenceEnumeration" base="xs:string" variety="Atomic"/>
+	<objectType name="Absence_ComponentObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Absence_ComponentReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Absence_ComponentObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Absence_ComponentObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Absence_InputObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Absence_InputReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Absence_InputObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Absence_InputObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Absence_InputType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Input_Reference" type="d3p1:Absence_InputObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Input_Data" type="d3p1:Absence_Input_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Absence_Input_DataType">
+		<property name="Absence_Input_ID" type="xs:string" lowerBound="0"/>
+		<property name="Batch_ID" type="xs:string" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Worker_Reference" type="d3p1:WorkerObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Position_Reference" type="d3p1:Position_ElementObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Component_Reference" type="d3p1:Absence_ComponentObjectType"/>
+		<property name="Start_Date" type="xs:date"/>
+		<property name="End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Reference_Date" type="xs:date"/>
+		<property name="Hours" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="18" fractionDigits="6"/>
+		</property>
+		<property name="Adjustment" type="xs:boolean" lowerBound="0"/>
+		<property name="Comment" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="Absence_Input_Request_CriteriaType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Employee_Reference" type="d3p1:WorkerObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Batch_Reference" type="d3p1:Application_BatchObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Absence_Input_Request_ReferencesType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Input_Reference" type="d3p1:Absence_InputObjectType" upperBound="-1"/>
+	</objectType>
+	<objectType name="Absence_Input_Response_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Input" type="d3p1:Absence_InputType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Absence_Input_Response_GroupType">
+		<property name="Include_Reference" type="xs:boolean" lowerBound="0"/>
+		<property name="Include_Absence_Input_Data" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Absence_Plan__All_ObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Absence_Plan__All_ReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Absence_Plan__All_ObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Absence_Plan__All_ObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Absence_TableObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Absence_TableReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Absence_TableObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Absence_TableObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Adjust_Time_Off_DataType">
+		<property name="Run_Time_Off_Validations" type="xs:boolean" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Worker_Reference" type="d3p1:WorkerObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Adjust_Time_Off_Entry_Data" type="d3p1:Adjust_Time_Off_Entry_DataType" upperBound="-1"/>
+	</objectType>
+	<objectType name="Adjust_Time_Off_Entry_DataType">
+		<property name="Time_Off_Entry_ID" type="xs:string" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Entry_Reference" type="d3p1:Time_Off_EntryObjectType"/>
+		<property name="Adjustment_to_Requested">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="9" fractionDigits="6"/>
+		</property>
+		<property name="Comment" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="Adjust_Time_Off_RequestType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Process_Parameters" type="d3p1:Business_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Adjust_Time_Off_Data" type="d3p1:Adjust_Time_Off_DataType"/>
+	</objectType>
+	<objectType name="Allowance_Unit_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Allowance_Unit_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Allowance_Unit_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Allowance_Unit_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Allowance_Value_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Allowance_Value_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Allowance_Value_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Allowance_Value_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Application_BatchObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Application_BatchReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Application_BatchObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Application_BatchObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Assign_Costing_Allocation_Event_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Costing_Override_Data" type="d3p1:Costing_Allocation_Interval_DataType" upperBound="-1"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Costing_Allocation_Level_Reference" type="d3p1:Costing_Allocation_LevelObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Costing_Allocation_Earning_Reference" type="d3p1:Earning__All_ObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Assign_Costing_Allocation_Sub_Business_ProcessType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Sub_Process_Parameters" type="d3p1:Business_Sub_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Position_Costing_Allocation_Assignment_Data" type="d3p1:Assign_Costing_Allocation_Event_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Assign_Organization_Roles_Event_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Role_Assignee_Reference" type="d3p1:RoleeObjectType" lowerBound="0"/>
+		<property name="Effective_Date" type="xs:date" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Role_Assignment" type="d3p1:Role_AssignmentType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Assign_Organization_Roles_Sub_Business_ProcessType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Sub_Process_Parameters" type="d3p1:Business_Sub_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Assign_Organization_Roles_Event_Data" type="d3p1:Assign_Organization_Roles_Event_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Assignable_RoleObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Assignable_RoleReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Assignable_RoleObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Assignable_RoleObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Benefit_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Benefit_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Benefit_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Benefit_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Bonus_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Bonus_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Bonus_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Bonus_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Business_Process_Attachment_DataType">
+		<property name="File_Name">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="255"/>
+		</property>
+		<property name="Event_Attachment_Description" type="xs:string" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Event_Attachment_Category_Reference" type="d3p1:Event_Attachment_CategoryObjectType" lowerBound="0"/>
+		<property name="File" type="xs:base64Binary" lowerBound="0"/>
+		<property name="Content_Type" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="80"/>
+		</property>
+	</objectType>
+	<objectType name="Business_Process_Comment_DataType">
+		<property name="Comment" type="xs:string" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Worker_Reference" type="d3p1:WorkerObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Business_Process_ParametersType">
+		<property name="Auto_Complete" type="xs:boolean" lowerBound="0"/>
+		<property name="Run_Now" type="xs:boolean" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Comment_Data" type="d3p1:Business_Process_Comment_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Process_Attachment_Data" type="d3p1:Business_Process_Attachment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Business_Sub_Process_ParametersType" ordered="false" sequenced="true">
+		<property name="Auto_Complete" type="xs:boolean" lowerBound="0"/>
+		<property name="Skip" type="xs:boolean" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Process_Comment_Data" type="d3p1:Business_Process_Comment_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Process_Attachment_Data" type="d3p1:Business_Process_Attachment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="COBRA_Eligibility_ReasonObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:COBRA_Eligibility_ReasonReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="COBRA_Eligibility_ReasonObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:COBRA_Eligibility_ReasonObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="COBRA_ParticipantObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:COBRA_ParticipantReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="COBRA_ParticipantObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:COBRA_ParticipantObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Calculated_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Calculated_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Calculated_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Calculated_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Carryover_Expiration_Limit_OverrideObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Carryover_Expiration_Limit_OverrideReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Carryover_Expiration_Limit_OverrideObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Carryover_Expiration_Limit_OverrideObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Carryover_OverrideType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Carryover_Override_Reference" type="d3p1:Carryover_Expiration_Limit_OverrideObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Carryover_Override_Data" type="d3p1:Carryover_Override_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Carryover_Override_Balance_Units_DataType">
+		<property name="Carryover_Expiration_Date" type="xs:date" lowerBound="0"/>
+		<property name="Carryover_Override_Balance_Units" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="18" fractionDigits="6"/>
+		</property>
+	</objectType>
+	<objectType name="Carryover_Override_DataType">
+		<property name="ID" type="xs:string" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Worker_Reference" type="d3p1:WorkerObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Plan_Reference" type="d3p1:Absence_Plan__All_ObjectType"/>
+		<property name="Carryover_Date" type="xs:date"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Position_Reference" type="d3p1:Position_ElementObjectType" lowerBound="0"/>
+		<property name="Carryover_Override_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="30" fractionDigits="6"/>
+		</property>
+		<property name="Carryover_Expiration_Date" type="xs:date"/>
+		<property name="Comments" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="Carryover_Override_Request_CriteriaType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="XMLNAME__Worker__Reference" type="d3p1:WorkerObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Carryover_Override_Request_ReferencesType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Carryover_Override_Reference" type="d3p1:Carryover_Expiration_Limit_OverrideObjectType" upperBound="-1"/>
+	</objectType>
+	<objectType name="Carryover_Override_Response_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Carryover_Override" type="d3p1:Carryover_OverrideType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Carryover_Override_Response_GroupType">
+		<property name="Include_Reference" type="xs:boolean" lowerBound="0"/>
+		<property name="Include_Carryover_Override_Data" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Commission_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Commission_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Commission_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Commission_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="CompanyObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:CompanyReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="CompanyObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:CompanyObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Compensatable_Guidelines_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Compensation_Package_Reference" type="d3p1:Compensation_PackageObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Compensation_Grade_Reference" type="d3p1:Compensation_GradeObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Compensation_Grade_Profile_Reference" type="d3p1:Compensation_Grade_ProfileObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Compensation_Step_Reference" type="d3p1:Compensation_StepObjectType" lowerBound="0"/>
+		<property name="Progression_Start_Date" type="xs:date" lowerBound="0"/>
+	</objectType>
+	<objectType name="Compensation_GradeObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Compensation_GradeReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Compensation_GradeObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Compensation_GradeObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Compensation_Grade_ProfileObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Compensation_Grade_ProfileReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Compensation_Grade_ProfileObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Compensation_Grade_ProfileObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Compensation_PackageObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Compensation_PackageReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Compensation_PackageObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Compensation_PackageObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Compensation_PeriodObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Compensation_PeriodReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Compensation_PeriodObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Compensation_PeriodObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Compensation_Proposed_For_Position_DataType">
+		<property name="Initialize_Using_Defaulting_Logic" type="xs:boolean" lowerBound="0"/>
+		<property name="Employee_Visibility_Date" type="xs:date" lowerBound="0"/>
+		<property name="Primary_Compensation_Basis" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Compensation_Guidelines_Data" type="d3p1:Compensatable_Guidelines_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Pay_Plan_Data" type="d3p1:Proposed_Base_Pay_Plan_Job_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Unit_Salary_Plan_Data" type="d3p1:Proposed_Salary_Unit_Plan_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Allowance_Plan_Data" type="d3p1:Proposed_Allowance_Plan_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Unit_Allowance_Plan_Data" type="d3p1:Proposed_Allowance_Unit_Plan_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Bonus_Plan_Data" type="d3p1:Proposed_Bonus_Plan_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Merit_Plan_Data" type="d3p1:Proposed_Merit_Plan_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Commission_Plan_Data" type="d3p1:Proposed_Commission_Plan_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Stock_Plan_Data" type="d3p1:Proposed_Stock_Plan_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Period_Salary_Plan_Data" type="d3p1:Proposed_Period_Salary_Plan_Assignment_Container_DataType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Calculated_Plan_Data" type="d3p1:Proposed_Calculated_Plan_Assignment_Container_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Compensation_StepObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Compensation_StepReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Compensation_StepObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Compensation_StepObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Costing_Allocation_Detail_Replacement_DataType">
+		<property name="Order" type="xs:string"/>
+		<property name="Default_from_Organization_Assignment" type="xs:boolean" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Costing_Override_Company_Reference" type="d3p1:CompanyObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Costing_Override_Worktag_Reference" type="d3p1:Tenanted_Payroll_WorktagObjectType" lowerBound="0" upperBound="-1"/>
+		<property name="Distribution_Percent">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="9" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Salary_Over_the_Cap_Costing_Allocation_Detail_Data" type="d3p1:Salary_Over_the_Cap_Costing_Allocation_Detail_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Costing_Allocation_Interval_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Costing_Interval_Update_Key" type="d3p1:Costing_Interval_Update_KeyType" lowerBound="0" upperBound="-1"/>
+		<property name="Costing_Override_ID" type="xs:string" lowerBound="0"/>
+		<property name="Start_Date" type="xs:date" lowerBound="0"/>
+		<property name="End_Date" type="xs:date" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Costing_Allocation_Detail_Data" type="d3p1:Costing_Allocation_Detail_Replacement_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Costing_Allocation_LevelObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Costing_Allocation_LevelReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Costing_Allocation_LevelObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Costing_Allocation_LevelObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Costing_Interval_Update_KeyType" ordered="false" sequenced="true">
+		<property name="Delete" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property name="Costing_Override_ID_Update_Key" type="xs:string" lowerBound="0"/>
+		<property name="Start_Date_Update_Key" type="xs:date" lowerBound="0"/>
+	</objectType>
+	<objectType name="CurrencyObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:CurrencyReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="CurrencyObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:CurrencyObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="DependentObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:DependentReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="DependentObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:DependentObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Earning__All_ObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Earning__All_ReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Earning__All_ObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Earning__All_ObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Edit_Service_Dates_Event_DataType">
+		<property name="Original_Hire_Date" type="xs:date" lowerBound="0"/>
+		<property name="Continuous_Service_Date" type="xs:date" lowerBound="0"/>
+		<property name="Expected_Retirement_Date" type="xs:date" lowerBound="0"/>
+		<property name="Retirement_Eligibility_Date" type="xs:date" lowerBound="0"/>
+		<property name="End_Employment_Date" type="xs:date" lowerBound="0"/>
+		<property name="Seniority_Date" type="xs:date" lowerBound="0"/>
+		<property name="Severance_Date" type="xs:date" lowerBound="0"/>
+		<property name="Contract_End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Benefits_Service_Date" type="xs:date" lowerBound="0"/>
+		<property name="Company_Service_Date" type="xs:date" lowerBound="0"/>
+		<property name="Time_Off_Service_Date" type="xs:date" lowerBound="0"/>
+		<property name="Vesting_Date" type="xs:date" lowerBound="0"/>
+		<property name="Date_Entered_Workforce" type="xs:date" lowerBound="0"/>
+		<property name="Days_Unemployed" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="12" fractionDigits="0"/>
+		</property>
+		<property name="Months_Continuous_Prior_Employment" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="14" fractionDigits="2"/>
+		</property>
+	</objectType>
+	<objectType name="Edit_Service_Dates_Sub_Business_ProcessType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Sub_Process_Parameters" type="d3p1:Business_Sub_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Edit_Service_Dates_Event_Data" type="d3p1:Edit_Service_Dates_Event_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Enter_Time_Off_DataType">
+		<property name="Turn_Off_Run_Time_Calculations_with_Time_Off_Approval" type="xs:boolean" lowerBound="0"/>
+		<property name="Run_Time_Off_Validations" type="xs:boolean" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Worker_Reference" type="d3p1:WorkerObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Enter_Time_Off_Entry_Data" type="d3p1:Enter_Time_Off_Entry_DataType" upperBound="-1"/>
+	</objectType>
+	<objectType name="Enter_Time_Off_Entry_DataType">
+		<property name="Time_Off_Entry_ID" type="xs:string" lowerBound="0"/>
+		<property name="Date" type="xs:date"/>
+		<property name="Start_Time" type="xs:time" lowerBound="0"/>
+		<property name="End_Time" type="xs:time" lowerBound="0"/>
+		<property name="Requested" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="9" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Type_Reference" type="d3p1:Time_Off_TypeObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Reference" type="d3p1:Time_OffObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Table_Reference" type="d3p1:Absence_TableObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Position_Reference" type="d3p1:Position_ElementObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Reason_Reference" type="d3p1:Time_Off_ReasonObjectType" lowerBound="0"/>
+		<property name="Comment" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="Enter_Time_Off_RequestType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Process_Parameters" type="d3p1:Business_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Enter_Time_Off_Data" type="d3p1:Enter_Time_Off_DataType"/>
+	</objectType>
+	<objectType name="Event_Attachment_CategoryObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Event_Attachment_CategoryReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Event_Attachment_CategoryObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Event_Attachment_CategoryObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Event_Classification_SubcategoryObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Event_Classification_SubcategoryReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Event_Classification_SubcategoryObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Event_Classification_SubcategoryObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="FrequencyObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:FrequencyReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="FrequencyObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:FrequencyObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Get_Absence_Inputs_RequestType" ordered="false" sequenced="true">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_References" type="d3p1:Absence_Input_Request_ReferencesType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Criteria" type="d3p1:Absence_Input_Request_CriteriaType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Filter" type="d3p1:Response_FilterType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Group" type="d3p1:Absence_Input_Response_GroupType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Get_Absence_Inputs_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_References" type="d3p1:Absence_Input_Request_ReferencesType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Criteria" type="d3p1:Absence_Input_Request_CriteriaType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Filter" type="d3p1:Response_FilterType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Group" type="d3p1:Absence_Input_Response_GroupType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Results" type="d3p1:Response_ResultsType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Data" type="d3p1:Absence_Input_Response_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Get_Carryover_Override_RequestType" ordered="false" sequenced="true">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_References" type="d3p1:Carryover_Override_Request_ReferencesType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Criteria" type="d3p1:Carryover_Override_Request_CriteriaType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Filter" type="d3p1:Response_FilterType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Group" type="d3p1:Carryover_Override_Response_GroupType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Get_Carryover_Override_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_References" type="d3p1:Carryover_Override_Request_ReferencesType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Criteria" type="d3p1:Carryover_Override_Request_CriteriaType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Filter" type="d3p1:Response_FilterType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Groups" type="d3p1:Carryover_Override_Response_GroupType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Results" type="d3p1:Response_ResultsType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Data" type="d3p1:Carryover_Override_Response_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Get_Override_Balances_RequestType" ordered="false" sequenced="true">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_References" type="d3p1:Override_Balance_Request_ReferencesType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Criteria" type="d3p1:Override_Balance_Request_CriteriaType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Filter" type="d3p1:Response_FilterType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Group" type="d3p1:Override_Balance_Response_GroupType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Get_Override_Balances_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_References" type="d3p1:Override_Balance_Request_ReferencesType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Criteria" type="d3p1:Override_Balance_Request_CriteriaType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Filter" type="d3p1:Response_FilterType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Groups" type="d3p1:Override_Balance_Response_GroupType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Results" type="d3p1:Response_ResultsType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Data" type="d3p1:Override_Balance_Response_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Get_Time_Off_Plan_Balances_RequestType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Criteria" type="d3p1:Time_Off_Plan_Balance_Request_CriteriaType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Filter" type="d3p1:Response_FilterType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Group" type="d3p1:Time_Off_Plan_Balance_Response_GroupType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Get_Time_Off_Plan_Balances_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Criteria" type="d3p1:Time_Off_Plan_Balance_Request_CriteriaType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Filter" type="d3p1:Response_FilterType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Group" type="d3p1:Time_Off_Plan_Balance_Response_GroupType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Results" type="d3p1:Response_ResultsType" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Response_Data" type="d3p1:Time_Off_Plan_Balance_Response_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Import_Time_Off_Request_Event_Batch_RequestType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Enter_Time_Off_Data" type="d3p1:Enter_Time_Off_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="InstanceObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Instance_IDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Instance_IDType">
+		<property name="parent_id" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="parent_type" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="type" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Leave_Request_DataType">
+		<property name="Request_Leave_of_Absence_ID" type="xs:string" lowerBound="0"/>
+		<property name="Correction" type="xs:boolean" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Leave_of_Absence_Type_Reference" type="d3p1:Leave_of_Absence_TypeObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Leave_Reason_Reference" type="d3p1:Leave_Type_ReasonObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Position_Reference" type="d3p1:Position_ElementObjectType" lowerBound="0"/>
+		<property name="First_Day_of_Leave" type="xs:date"/>
+		<property name="Last_Day_of_Work" type="xs:date" lowerBound="0"/>
+		<property name="Estimated_Last_Day_of_Leave" type="xs:date"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Links_Back_to_Prior_Event_Reference" type="d3p1:Leave_Request_EventObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Dependent_Reference" type="d3p1:DependentObjectType" lowerBound="0"/>
+		<property name="Last_Date_for_Which_Paid" type="xs:date" lowerBound="0"/>
+		<property name="Expected_Due_Date" type="xs:date" lowerBound="0"/>
+		<property name="Child_s_Birth_Date" type="xs:date" lowerBound="0"/>
+		<property name="Stillbirth_Baby_Deceased" type="xs:boolean" lowerBound="0"/>
+		<property name="Date_Baby_Arrived_Home_From_Hospital" type="xs:date" lowerBound="0"/>
+		<property name="Adoption_Placement_Date" type="xs:date" lowerBound="0"/>
+		<property name="Adoption_Notification_Date" type="xs:date" lowerBound="0"/>
+		<property name="Date_Child_Entered_Country" type="xs:date" lowerBound="0"/>
+		<property name="Multiple_Child_Indicator" type="xs:boolean" lowerBound="0"/>
+		<property name="Number_of_Babies_Adopted_Children" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="2" fractionDigits="0"/>
+		</property>
+		<property name="Number_of_Previous_Births" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="2" fractionDigits="0"/>
+		</property>
+		<property name="Number_of_Previous_Maternity_Leaves" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="2" fractionDigits="0"/>
+		</property>
+		<property name="Number_of_Child_Dependents" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="2" fractionDigits="0"/>
+		</property>
+		<property name="Single_Parent_Indicator" type="xs:boolean" lowerBound="0"/>
+		<property name="Age_of_Dependent" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="3" fractionDigits="0"/>
+		</property>
+		<property name="Work_Related" type="xs:boolean" lowerBound="0"/>
+		<property name="Stop_Payment_Date" type="xs:date" lowerBound="0"/>
+		<property name="Social_Security_Disability_Code" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="8"/>
+		</property>
+		<property name="Location_During_Leave" type="xs:string" lowerBound="0"/>
+		<property name="Caesarean_Section_Birth" type="xs:boolean" lowerBound="0"/>
+		<property name="Leave_Percentage" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="5" fractionDigits="2"/>
+		</property>
+		<property name="Week_of_Confinement" type="xs:date" lowerBound="0"/>
+		<property name="Leave_Entitlement_Override" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="5" fractionDigits="0"/>
+		</property>
+		<property name="Date_of_Recall" type="xs:date" lowerBound="0"/>
+	</objectType>
+	<objectType name="Leave_Request_EventObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Leave_Request_EventReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Leave_Request_EventObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Leave_Request_EventObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Leave_Type_ReasonObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Leave_Type_ReasonReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Leave_Type_ReasonObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Leave_Type_ReasonObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Leave_of_Absence_TypeObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Leave_of_Absence_TypeReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Leave_of_Absence_TypeObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Leave_of_Absence_TypeObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Leaves_Returning_from_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Leave_of_Absence_Reference" type="d3p1:Leave_Request_EventObjectType"/>
+		<property name="Correction" type="xs:boolean" lowerBound="0"/>
+		<property name="Actual_Last_Day_of_Leave" type="xs:date"/>
+	</objectType>
+	<objectType name="Merit_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Merit_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Merit_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Merit_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="OrganizationObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:OrganizationReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="OrganizationObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:OrganizationObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Organization_Role_Assignment_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Role_Assigner_Reference" type="d3p1:Role_AssignerObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Organization_Role_Reference" type="d3p1:Assignable_RoleObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Role_Assignee_Reference" type="d3p1:RoleeObjectType" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Single_Assignment_Manager_Reference" type="d3p1:RoleeObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Override_BalanceType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Override_Balance_Reference" type="d3p1:Time_Off_Plan_BalanceObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Override_Balance_Data" type="d3p1:Override_Balance_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Override_Balance_DataType">
+		<property name="ID" type="xs:string" lowerBound="0"/>
+		<property name="Batch_ID" type="xs:string" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Worker_Reference" type="d3p1:WorkerObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Position_Reference" type="d3p1:Position_ElementObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Plan_Reference" type="d3p1:Absence_Plan__All_ObjectType"/>
+		<property name="Override_Balance_Date" type="xs:date"/>
+		<property name="Override_Balance_Units" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="18" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Override_Balance_Units_Data" type="d3p1:Carryover_Override_Balance_Units_DataType" lowerBound="0" upperBound="-1"/>
+		<property name="Comments" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="Override_Balance_Request_CriteriaType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Employee_Reference" type="d3p1:WorkerObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Batch_Reference" type="d3p1:Application_BatchObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Override_Balance_Request_ReferencesType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Override_Balance_Reference" type="d3p1:Time_Off_Plan_BalanceObjectType" upperBound="-1"/>
+	</objectType>
+	<objectType name="Override_Balance_Response_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Override_Balance" type="d3p1:Override_BalanceType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Override_Balance_Response_GroupType">
+		<property name="Include_Reference" type="xs:boolean" lowerBound="0"/>
+		<property name="Include_Override_Balance_Data" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Period_Salary_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Period_Salary_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Period_Salary_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Period_Salary_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="PositionObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:PositionReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="PositionObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:PositionObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Position_ElementObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Position_ElementReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Position_ElementObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Position_ElementObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Processing_FaultType">
+		<property name="Detail_Message" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="Propose_Compensation_For_Leave_of_Absence_Sub_Business_ProcessType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Position_Element_for_Compensation_Transaction_Reference" type="d3p1:Position_ElementObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Reason_Reference" type="d3p1:Event_Classification_SubcategoryObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Propose_Compensation_for_Leave_of_Absence_Data" type="d3p1:Compensation_Proposed_For_Position_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Propose_Compensation_for_Leave_of_Absence_Sub_ProcessType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Sub_Process_Parameters" type="d3p1:Business_Sub_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Propose_Compensation_for_Leave_of_Absence_Data" type="d3p1:Propose_Compensation_For_Leave_of_Absence_Sub_Business_ProcessType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Allowance_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Allowance_Plan_Sub_Data" type="d3p1:Proposed_Allowance_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Allowance_Plan_Assignment_DataType" ordered="false" sequenced="true">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Allowance_Plan_Reference" type="d3p1:Allowance_Value_PlanObjectType" lowerBound="0"/>
+		<property name="Percent" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="20" fractionDigits="10"/>
+		</property>
+		<property name="Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property name="Manage_by_Compensation_Basis_Override_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Currency_Reference" type="d3p1:CurrencyObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Frequency_Reference" type="d3p1:FrequencyObjectType" lowerBound="0"/>
+		<property name="Expected_End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Reimbursement_Start_Date" type="xs:date" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Fixed_for_Manage_by_Basis_Total" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Allowance_Unit_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Unit_Allowance_Plan_Sub_Data" type="d3p1:Proposed_Allowance_Unit_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Allowance_Unit_Plan_Assignment_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Unit_Allowance_Plan_Reference" type="d3p1:Allowance_Unit_PlanObjectType" lowerBound="0"/>
+		<property name="Number_of_Units" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="21" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Frequency_Reference" type="d3p1:FrequencyObjectType" lowerBound="0"/>
+		<property name="Per_Unit_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Currency_Reference" type="d3p1:CurrencyObjectType" lowerBound="0"/>
+		<property name="Reimbursement_Start_Date" type="xs:date" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Fixed_for_Manage_by_Basis_Total" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Base_Pay_Plan_Job_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Pay_Plan_Sub_Data" type="d3p1:Proposed_Base_Pay_Plan_Job_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Base_Pay_Plan_Job_Assignment_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Pay_Plan_Reference" type="d3p1:Salary_Pay_PlanObjectType" lowerBound="0"/>
+		<property name="Amount">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Currency_Reference" type="d3p1:CurrencyObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Frequency_Reference" type="d3p1:FrequencyObjectType"/>
+		<property name="Expected_End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Bonus_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Bonus_Plan_Sub_Data" type="d3p1:Proposed_Bonus_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Bonus_Plan_Assignment_DataType" ordered="false" sequenced="true">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Bonus_Plan_Reference" type="d3p1:Bonus_PlanObjectType" lowerBound="0"/>
+		<property name="Individual_Target_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property name="Individual_Target_Percent" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="16" fractionDigits="6"/>
+		</property>
+		<property name="Manage_by_Compensation_Basis_Override_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property name="Guaranteed_Minimum" type="xs:boolean" lowerBound="0"/>
+		<property name="Percent_Assigned" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="16" fractionDigits="6"/>
+		</property>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Fixed_for_Manage_by_Basis_Total" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Calculated_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Calculated_Plan_Sub_Data" type="d3p1:Proposed_Calculated_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Calculated_Plan_Assignment_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Calculated_Plan_Reference" type="d3p1:Calculated_PlanObjectType" lowerBound="0"/>
+		<property name="Manage_by_Compensation_Basis_Override_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Currency_Reference" type="d3p1:CurrencyObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Frequency_Reference" type="d3p1:FrequencyObjectType" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Commission_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Commission_Plan_Sub_Data" type="d3p1:Proposed_Commission_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Commission_Plan_Assignment_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Commission_Plan_Reference" type="d3p1:Commission_PlanObjectType" lowerBound="0"/>
+		<property name="Target_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Currency_Reference" type="d3p1:CurrencyObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Frequency_Reference" type="d3p1:FrequencyObjectType" lowerBound="0"/>
+		<property name="Draw_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="21" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Draw_Frequency_Reference" type="d3p1:FrequencyObjectType" lowerBound="0"/>
+		<property name="Draw_Duration" type="xs:string" lowerBound="0"/>
+		<property name="Recoverable" type="xs:boolean" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Fixed_for_Manage_by_Basis_Total" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Merit_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Merit_Plan_Sub_Data" type="d3p1:Proposed_Merit_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Merit_Plan_Assignment_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Merit_Plan_Reference" type="d3p1:Merit_PlanObjectType" lowerBound="0"/>
+		<property name="Individual_Target_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property name="Individual_Target_Percent" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="16" fractionDigits="6"/>
+		</property>
+		<property name="Guaranteed_Minimum" type="xs:boolean" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Period_Salary_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Period_Salary_Plan_Sub_Data" type="d3p1:Proposed_Period_Salary_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Period_Salary_Plan_Assignment_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Period_Salary_Plan_Reference" type="d3p1:Period_Salary_PlanObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Compensation_Period_Reference" type="d3p1:Compensation_PeriodObjectType" lowerBound="0"/>
+		<property name="Manage_by_Compensation_Basis_Override_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Currency_Reference" type="d3p1:CurrencyObjectType" lowerBound="0"/>
+		<property name="Compensation_Period_Multiplier" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="18" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Frequency_Reference" type="d3p1:FrequencyObjectType" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Salary_Unit_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Unit_Salary_Plan_Sub_Data" type="d3p1:Proposed_Salary_Unit_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Salary_Unit_Plan_Assignment_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Unit_Salary_Plan_Reference" type="d3p1:Salary_Unit_PlanObjectType" lowerBound="0"/>
+		<property name="Per_Unit_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Currency_Reference" type="d3p1:CurrencyObjectType" lowerBound="0"/>
+		<property name="Default_Units" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="21" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Frequency_Reference" type="d3p1:FrequencyObjectType" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+	</objectType>
+	<objectType name="Proposed_Stock_Plan_Assignment_Container_DataType">
+		<property name="Replace" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Stock_Plan_Sub_Data" type="d3p1:Proposed_Stock_Plan_Assignment_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Proposed_Stock_Plan_Assignment_DataType" ordered="false" sequenced="true">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Stock_Plan_Reference" type="d3p1:Stock_PlanObjectType" lowerBound="0"/>
+		<property name="Individual_Target_Shares" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="21" fractionDigits="6"/>
+		</property>
+		<property name="Individual_Target_Percent" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="18" fractionDigits="6"/>
+		</property>
+		<property name="Individual_Target_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property name="Manage_by_Compensation_Basis_Override_Amount" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Currency_Reference" type="d3p1:CurrencyObjectType" lowerBound="0"/>
+		<property name="Actual_End_Date" type="xs:date" lowerBound="0"/>
+		<property name="Fixed_for_Manage_by_Basis_Total" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Put_Absence_Input_RequestType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Input_Reference" type="d3p1:Absence_InputObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Input_Data" type="d3p1:Absence_Input_DataType"/>
+	</objectType>
+	<objectType name="Put_Absence_Input_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Absence_Input_Reference" type="d3p1:Absence_InputObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Put_Carryover_Override_RequestType">
+		<property name="Add_Only" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Carryover_Expiration_Limit_Override_Reference" type="d3p1:Carryover_Expiration_Limit_OverrideObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Carryover_Override_Data" type="d3p1:Carryover_Override_DataType"/>
+	</objectType>
+	<objectType name="Put_Carryover_Override_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Carryover_Expiration_Limit_Override_Reference" type="d3p1:Carryover_Expiration_Limit_OverrideObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Put_Import_Process_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Import_Process_Reference" type="d3p1:Web_Service_Background_Process_RuntimeObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Header_Instance_Reference" type="d3p1:InstanceObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Put_Override_Balance_RequestType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Override_Balance_Reference" type="d3p1:Time_Off_Plan_BalanceObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Override_Balance_Data" type="d3p1:Override_Balance_DataType"/>
+	</objectType>
+	<objectType name="Put_Override_Balance_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Override_Balance_Reference" type="d3p1:Time_Off_Plan_BalanceObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Request_Leave_of_Absence_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Worker_Reference" type="d3p1:WorkerObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Leave_Request_Data" type="d3p1:Leave_Request_DataType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Review_COBRA_Eligibility_Sub_Process" type="d3p1:Review_COBRA_Eligibility_Sub_Business_ProcessType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Review_Payroll_Interface_Event_Sub_Process" type="d3p1:Review_Payroll_Interface_Data_Extract_Business_Sub_ProcessType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Propose_Compensation_for_Leave_of_Absence_Sub_Process" type="d3p1:Propose_Compensation_for_Leave_of_Absence_Sub_ProcessType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Assign_Organization_Roles_Sub_Process" type="d3p1:Assign_Organization_Roles_Sub_Business_ProcessType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Assign_Costing_Allocation_Sub_Process" type="d3p1:Assign_Costing_Allocation_Sub_Business_ProcessType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Request_Leave_of_Absence_RequestType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Process_Parameters" type="d3p1:Business_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Leave_of_Absence_Data" type="d3p1:Request_Leave_of_Absence_DataType"/>
+	</objectType>
+	<objectType name="Request_Leave_of_Absence_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Event_Reference" type="d3p1:Leave_Request_EventObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Request_Return_from_Leave_of_Absence_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Worker_Reference" type="d3p1:WorkerObjectType"/>
+		<property name="First_Day_Back_at_Work" type="xs:date" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Leaves_Returning_from_Data" type="d3p1:Leaves_Returning_from_DataType" upperBound="-1"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Edit_Service_Dates_Sub_Process" type="d3p1:Edit_Service_Dates_Sub_Business_ProcessType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Review_Payroll_Interface_Event_Sub_Process" type="d3p1:Review_Payroll_Interface_Data_Extract_Business_Sub_ProcessType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Propose_Compensation_for_Leave_of_Absence_Sub_Process" type="d3p1:Propose_Compensation_for_Leave_of_Absence_Sub_ProcessType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Assign_Organization_Roles_Sub_Process" type="d3p1:Assign_Organization_Roles_Sub_Business_ProcessType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Request_Return_from_Leave_of_Absence_RequestType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Process_Parameters" type="d3p1:Business_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Request_Return_from_Leave_of_Absence_Data" type="d3p1:Request_Return_from_Leave_of_Absence_DataType"/>
+	</objectType>
+	<objectType name="Request_Return_from_Leave_of_Absence_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Event_Reference" type="d3p1:Unique_IdentifierObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Response_FilterType">
+		<property name="As_Of_Effective_Date" type="xs:date" lowerBound="0"/>
+		<property name="As_Of_Entry_DateTime" type="xs:dateTime" lowerBound="0"/>
+		<property name="Page" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="12" fractionDigits="0"/>
+		</property>
+		<property name="Count" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="3" fractionDigits="0"/>
+		</property>
+	</objectType>
+	<objectType name="Response_ResultsType">
+		<property name="Total_Results" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="12" fractionDigits="0"/>
+		</property>
+		<property name="Total_Pages" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="12" fractionDigits="0"/>
+		</property>
+		<property name="Page_Results" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="12" fractionDigits="0"/>
+		</property>
+		<property name="Page" lowerBound="0">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="12" fractionDigits="0"/>
+		</property>
+	</objectType>
+	<objectType name="Review_COBRA_Eligibility_DataType">
+		<property name="COBRA_Eligible" type="xs:boolean" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Reason_Reference" type="d3p1:COBRA_Eligibility_ReasonObjectType" lowerBound="0"/>
+		<property name="COBRA_Eligible_Date" type="xs:date" lowerBound="0"/>
+		<property name="Qualifying_Event_Date" type="xs:date" lowerBound="0"/>
+		<property name="Coverage_End_Date" type="xs:date" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Participant_Reference" type="d3p1:COBRA_ParticipantObjectType" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Benefit_Plan_Reference" type="d3p1:Benefit_PlanObjectType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Review_COBRA_Eligibility_Sub_Business_ProcessType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Sub_Process_Parameters" type="d3p1:Business_Sub_Process_ParametersType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Review_COBRA_Eligibility_Data" type="d3p1:Review_COBRA_Eligibility_DataType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Review_Payroll_Interface_Data_Extract_Business_Sub_ProcessType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Business_Sub_Process_Parameters" type="d3p1:Business_Sub_Process_ParametersType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Role_AssignerObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Role_AssignerReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Role_AssignerObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Role_AssignerObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Role_AssignmentType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Role_Assignment_Reference" type="d3p1:Unique_IdentifierObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Role_Assignment_Data" type="d3p1:Organization_Role_Assignment_DataType"/>
+	</objectType>
+	<objectType name="RoleeObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:RoleeReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="RoleeObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:RoleeObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Salary_Over_the_Cap_Costing_Allocation_Detail_DataType">
+		<property name="SOC_Order" type="xs:string"/>
+		<property name="SOC_Default_from_Organization_Assignment" type="xs:boolean" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="SOC_Costing_Override_Company_Reference" type="d3p1:CompanyObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="SOC_Override_Worktag_Reference" type="d3p1:Tenanted_Payroll_WorktagObjectType" lowerBound="0" upperBound="-1"/>
+		<property name="SOC_Distribution_Percent">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" minInclusive="0" totalDigits="9" fractionDigits="6"/>
+		</property>
+	</objectType>
+	<objectType name="Salary_Pay_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Salary_Pay_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Salary_Pay_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Salary_Pay_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Salary_Unit_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Salary_Unit_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Salary_Unit_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Salary_Unit_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Stock_PlanObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Stock_PlanReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Stock_PlanObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Stock_PlanObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Tenanted_Payroll_WorktagObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Tenanted_Payroll_WorktagReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="parent_id" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="parent_type" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Tenanted_Payroll_WorktagObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Tenanted_Payroll_WorktagObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_OffObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Time_OffReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Time_OffObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Time_OffObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_EntryObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Time_Off_EntryReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Time_Off_EntryObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Time_Off_EntryObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_Entry_ReferencesType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Entry_Reference" type="d3p1:Time_Off_EntryObjectType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_Event_ResponseType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Event_Reference" type="d3p1:Unique_IdentifierObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Entry_References" type="d3p1:Time_Off_Entry_ReferencesType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_Plan_BalanceObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Time_Off_Plan_BalanceReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Time_Off_Plan_BalanceObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Time_Off_Plan_BalanceObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_Plan_BalanceType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Employee_Reference" type="d3p1:WorkerObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Plan_Balance_Data" type="d3p1:Time_Off_Plan_Balance_DataType" lowerBound="0"/>
+	</objectType>
+	<objectType name="Time_Off_Plan_Balance_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Plan_Balance_Record" type="d3p1:Time_Off_Plan_Balance_RecordType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_Plan_Balance_Position_RecordType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Position_Reference" type="d3p1:PositionObjectType" lowerBound="0"/>
+		<property name="Time_Off_Plan_Balance">
+			<typeDef xsi:type="ValueType" base="xs:decimal" variety="Atomic" totalDigits="26" fractionDigits="6"/>
+		</property>
+	</objectType>
+	<objectType name="Time_Off_Plan_Balance_RecordType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Plan_Reference" type="d3p1:Absence_Plan__All_ObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Unit_of_Time_Reference" type="d3p1:Unit_of_TimeObjectType"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Plan_Balance_Position_Record" type="d3p1:Time_Off_Plan_Balance_Position_RecordType" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_Plan_Balance_Request_CriteriaType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Employee_Reference" type="d3p1:WorkerObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Plan_Reference" type="d3p1:Absence_Plan__All_ObjectType" lowerBound="0"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Organization_Reference" type="d3p1:OrganizationObjectType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_Plan_Balance_Response_DataType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Time_Off_Plan_Balance" type="d3p1:Time_Off_Plan_BalanceType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_Plan_Balance_Response_GroupType">
+		<property name="Include_Reference" type="xs:boolean" lowerBound="0"/>
+		<property name="Include_Time_Off_Plan_Balance_Data" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="Time_Off_ReasonObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Time_Off_ReasonReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Time_Off_ReasonObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Time_Off_ReasonObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Time_Off_TypeObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Time_Off_TypeReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Time_Off_TypeObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Time_Off_TypeObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Unique_IdentifierObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Unique_IdentifierReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Unique_IdentifierObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Unique_IdentifierObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Unit_of_TimeObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Unit_of_TimeReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Unit_of_TimeObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Unit_of_TimeObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Validation_ErrorType">
+		<property name="Message" type="xs:string" lowerBound="0"/>
+		<property name="Detail_Message" type="xs:string" lowerBound="0"/>
+		<property name="Xpath" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="Validation_FaultType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="Validation_Error" type="d3p1:Validation_ErrorType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Web_Service_Background_Process_RuntimeObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:Web_Service_Background_Process_RuntimeReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="Web_Service_Background_Process_RuntimeObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:Web_Service_Background_Process_RuntimeObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Workday_Common_HeaderType">
+		<property name="Include_Reference_Descriptors_In_Response" type="xs:boolean" lowerBound="0"/>
+	</objectType>
+	<objectType name="WorkerObjectIDType">
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="type" type="d3p1:WorkerReferenceEnumeration" lowerBound="1" form="Attribute"/>
+		<property name="__content" type="xs:string" form="Text"/>
+	</objectType>
+	<objectType name="WorkerObjectType">
+		<property name="Descriptor" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="urn:com.workday/bsvc" name="ID" type="d3p1:WorkerObjectIDType" lowerBound="0" upperBound="-1"/>
+	</objectType>
+</package>
